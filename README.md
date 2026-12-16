@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="./Himanshu_Singh_GitHub_Banner.png" alt="Himanshu Singh — Data Science Student at IIT Madras" width="100%">
+<img src="./<img width="1280" height="400" alt="image" src="https://github.com/user-attachments/assets/e158db63-71fc-43c4-aaa5-a99266b785fe" />
+" alt="Himanshu Singh — Data Science Student at IIT Madras" width="100%">
 
 # Hi, I'm Himanshu Singh 👋
 
